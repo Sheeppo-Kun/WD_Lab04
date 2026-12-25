@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CineShelf - Thư viện phim cá nhân.">
+  <title>CineShelf | Thư viện phim</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home" aria-label="CineShelf - Trang chủ">
+      <span class="brand-mark">C</span>
+      <span>CINE<span class="brand-light">SHELF</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <a class="active" href="#home">Trang chủ</a>
+      <a href="#library">Thư viện phim</a>
+      <a href="#categories">Thể loại</a>
+      <a href="#add-movie">Thêm phim</a>
+    </nav>
+    <a class="header-link" href="#add-movie">+ Thêm phim</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR PERSONAL MOVIE SPACE</p>
+        <h1>Mỗi bộ phim<br>là một <em>thế giới.</em></h1>
+        <p class="hero-description">Lưu giữ những câu chuyện đáng nhớ, khám phá tác phẩm mới và xây dựng bộ sưu tập phim theo sở thích của bạn.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#library">Khám phá thư viện <span>↗</span></a>
+          <a class="text-link" href="#categories">Xem thể loại</a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span> Bộ sưu tập phim được tuyển chọn</div>
+      </div>
+      <div class="hero-art" aria-label="Khu vực hình ảnh giới thiệu">
+        <div class="hero-frame frame-back"></div>
+        <div class="hero-frame frame-front">
+          <div class="frame-top"><span>CINESHELF / FEATURED</span><span>FEATURED</span></div>
+          <div class="film-reel">✳</div>
+          <div class="frame-bottom"><strong>THE ART OF<br>STORYTELLING</strong><span>EST. 2026</span></div>
+        </div>
+        <span class="art-caption">A COLLECTION OF STORIES</span>
+      </div>
+    </section>
+
+    <section class="overview" aria-label="Tổng quan thư viện">
+      <div class="overview-heading"><span class="section-kicker">AT A GLANCE</span><h2>Không gian điện ảnh</h2></div>
+      <div class="stat"><strong id="stat-total">0</strong><span>Bộ phim</span></div>
+      <div class="stat"><strong id="stat-favorite">0</strong><span>Yêu thích</span></div>
+      <div class="stat"><strong id="stat-short">0</strong><span>Phim ≤ 120 phút</span></div>
+      <div class="stat"><strong id="stat-average">0</strong><span>Thời lượng TB</span></div>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="section-heading">
+        <div><p class="section-kicker">THE COLLECTION</p><h2>Thư viện phim</h2><p class="section-subtitle">Những câu chuyện đáng xem, được lưu trữ tại một nơi.</p></div>
+        <div class="heading-side"><span class="collection-count" id="result-count">0 / 0 MOVIES</span><button class="small-button" id="reset-data" type="button">Khôi phục dữ liệu gốc</button></div>
+      </div>
+
+      <div class="filter-area" id="categories">
+        <div class="filter-heading"><span>LỌC THEO THỂ LOẠI</span><span>NHẤN / ĐỂ TÌM KIẾM</span></div>
+        <div class="filter-controls" id="category-filter">
+          <button type="button" class="chip active" data-category="all">Tất cả</button>
+          <button type="button" class="chip" data-category="Hành động">Hành động</button>
+          <button type="button" class="chip" data-category="Hoạt hình">Hoạt hình</button>
+          <button type="button" class="chip" data-category="Khoa học viễn tưởng">Khoa học viễn tưởng</button>
+          <button type="button" class="chip" data-category="Tâm lý">Tâm lý</button>
+          <button type="button" class="chip" data-category="Khác">Khác</button>
+        </div>
+        <div class="toolbar">
+          <input id="search-input" type="search" placeholder="Tìm theo tên phim hoặc diễn viên..." aria-label="Tìm kiếm">
+          <select id="age-filter" aria-label="Lọc độ tuổi"><option value="all">Mọi độ tuổi</option><option>P</option><option>T13</option><option>T16</option><option>T18</option></select>
+          <select id="sort-select" aria-label="Sắp xếp"><option value="newest">Mới thêm</option><option value="name">Tên A → Z</option><option value="shortest">Thời lượng ngắn nhất</option></select>
+          <label class="check"><input type="checkbox" id="favorite-only"> Chỉ phim yêu thích</label>
+        </div>
+      </div>
+
+      <div class="state" id="state-box" role="status" hidden></div>
+      <div class="movie-grid" id="movie-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-mark">“</span>
+      <p>Movies are the memories<br>we choose to keep.</p>
+      <span class="quote-credit">CINESHELF / MOVIE ARCHIVE</span>
+    </section>
+
+    <section class="add-section" id="add-movie">
+      <div class="add-copy"><p class="section-kicker">GROW THE COLLECTION</p><h2>Thêm một<br><em>bộ phim mới.</em></h2><p>Lưu bộ phim bạn yêu thích vào thư viện CineShelf của riêng mình.</p></div>
+      <form class="movie-form" id="movie-form" novalidate>
+        <div class="form-title"><span id="form-title">THÊM PHIM MỚI</span><span>CINESHELF</span></div>
+        <input type="hidden" id="movie-id" name="id">
+        <div><label for="name">Tên phim <b>*</b></label><input id="name" name="name" type="text" placeholder="Nhập tên bộ phim"><small class="error" data-error-for="name"></small></div>
+        <div class="form-row"><div><label for="year">Năm phát hành <b>*</b></label><input id="year" name="year" type="number" placeholder="Ví dụ: 2024"><small class="error" data-error-for="year"></small></div><div><label for="duration">Thời lượng (phút) <b>*</b></label><input id="duration" name="duration" type="number" placeholder="Ví dụ: 120"><small class="error" data-error-for="duration"></small></div></div>
+        <div class="form-row"><div><label for="category">Thể loại <b>*</b></label><select id="category" name="category"><option value="">Chọn</option><option>Hành động</option><option>Hoạt hình</option><option>Khoa học viễn tưởng</option><option>Tâm lý</option><option>Khác</option></select><small class="error" data-error-for="category"></small></div><div><label for="country">Quốc gia <b>*</b></label><select id="country" name="country"><option value="">Chọn</option><option>Mỹ</option><option>Nhật Bản</option><option>Hàn Quốc</option><option>Việt Nam</option><option>Khác</option></select><small class="error" data-error-for="country"></small></div></div>
+        <div class="form-row"><div><label for="age">Độ tuổi <b>*</b></label><select id="age" name="age"><option value="">Chọn</option><option>P</option><option>T13</option><option>T16</option><option>T18</option></select><small class="error" data-error-for="age"></small></div><div><label for="director">Đạo diễn <b>*</b></label><input id="director" name="director" type="text" placeholder="Tên đạo diễn"><small class="error" data-error-for="director"></small></div></div>
+        <label for="score">Điểm của bạn: <output id="score-output">8</output>/10</label><input id="score" name="score" type="range" min="1" max="10" value="8">
+        <div><label for="cast">Diễn viên (mỗi dòng một người) <b>*</b></label><textarea id="cast" name="cast" rows="4" placeholder="Diễn viên 1&#10;Diễn viên 2"></textarea><small class="error" data-error-for="cast"></small></div>
+        <div><label for="poster">Poster (đường dẫn hoặc URL ảnh)</label><input id="poster" name="poster" type="text" placeholder="assets/posters/ten-phim.jpg"><small class="error" data-error-for="poster"></small></div>
+        <div><label for="description">Mô tả</label><textarea id="description" name="description" rows="3" placeholder="Nội dung chính của phim"></textarea><small class="error" data-error-for="description"></small></div>
+        <label class="consent"><input type="checkbox" name="favorite"> Đánh dấu yêu thích</label>
+        <div class="form-actions"><button class="button button-primary submit-button" id="submit-button" type="submit">Thêm phim ↗</button><button class="small-button" type="reset">Làm mới form</button></div>
+      </form>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <p class="section-kicker">DISCOVER / TVMAZE API</p><h2>Tìm trên TVMaze</h2>
+      <p class="section-subtitle">Tìm tối đa 8 kết quả (phim truyền hình) và thêm vào thư viện.</p>
+      <form id="explore-form" class="explore-form movie-form">
+        <input id="explore-input" type="search" placeholder="Nhập tên tiếng Anh, ví dụ: batman" aria-label="Tên phim cần tìm">
+        <button class="button button-primary" type="submit">Tìm phim</button>
+      </form>
+      <div class="state" id="explore-state" role="status" hidden></div>
+      <ul class="explore-list" id="explore-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">C</span><span>CINE<span class="brand-light">SHELF</span></span></a>
+    <p>Personal Movie Library · HTML · CSS · JavaScript</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <dialog class="modal-card" id="movie-dialog">
+    <div id="dialog-body"></div>
+    <form method="dialog"><button class="button button-primary">Đóng thông tin</button></form>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

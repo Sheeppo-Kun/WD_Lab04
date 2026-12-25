@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "name": "Interstellar",
+    "year": 2014,
+    "category": "Khoa học viễn tưởng",
+    "country": "Mỹ",
+    "duration": 169,
+    "age": "T13",
+    "score": 9,
+    "favorite": true,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain"
+    ],
+    "poster": "assets/posters/interstellar.jpg",
+    "description": "Một nhóm nhà thám hiểm du hành qua hố sâu vũ trụ để tìm nơi sống mới cho nhân loại."
+  },
+  {
+    "id": 2,
+    "name": "Inception",
+    "year": 2010,
+    "category": "Khoa học viễn tưởng",
+    "country": "Mỹ",
+    "duration": 148,
+    "age": "T13",
+    "score": 9,
+    "favorite": false,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Elliot Page"
+    ],
+    "poster": "assets/posters/inception.jpg",
+    "description": "Một chuyên gia xâm nhập giấc mơ nhận nhiệm vụ cấy ý tưởng vào tiềm thức mục tiêu."
+  },
+  {
+    "id": 3,
+    "name": "The Dark Knight",
+    "year": 2008,
+    "category": "Hành động",
+    "country": "Mỹ",
+    "duration": 152,
+    "age": "T16",
+    "score": 9,
+    "favorite": true,
+    "director": "Christopher Nolan",
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Gary Oldman"
+    ],
+    "poster": "assets/posters/dark-knight.jpg",
+    "description": "Batman đối mặt Joker, kẻ đẩy Gotham đến giới hạn đạo đức."
+  },
+  {
+    "id": 4,
+    "name": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "category": "Hoạt hình",
+    "country": "Mỹ",
+    "duration": 117,
+    "age": "P",
+    "score": 8,
+    "favorite": false,
+    "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+    "cast": [
+      "Shameik Moore",
+      "Jake Johnson",
+      "Hailee Steinfeld"
+    ],
+    "poster": "assets/posters/spider-verse.jpg",
+    "description": "Miles Morales gặp những Spider-Man đến từ các vũ trụ khác."
+  },
+  {
+    "id": 5,
+    "name": "Your Name",
+    "year": 2016,
+    "category": "Hoạt hình",
+    "country": "Nhật Bản",
+    "duration": 106,
+    "age": "T13",
+    "score": 9,
+    "favorite": true,
+    "director": "Makoto Shinkai",
+    "cast": [
+      "Ryunosuke Kamiki",
+      "Mone Kamishiraishi"
+    ],
+    "poster": "assets/posters/your-name.jpg",
+    "description": "Hai học sinh xa lạ hoán đổi cơ thể và tìm cách kết nối với nhau."
+  },
+  {
+    "id": 6,
+    "name": "The Shawshank Redemption",
+    "year": 1994,
+    "category": "Tâm lý",
+    "country": "Mỹ",
+    "duration": 142,
+    "age": "T16",
+    "score": 10,
+    "favorite": false,
+    "director": "Frank Darabont",
+    "cast": [
+      "Tim Robbins",
+      "Morgan Freeman"
+    ],
+    "poster": "assets/posters/shawshank.jpg",
+    "description": "Tình bạn và hy vọng trong nhà tù Shawshank."
+  },
+  {
+    "id": 7,
+    "name": "Parasite",
+    "year": 2019,
+    "category": "Tâm lý",
+    "country": "Hàn Quốc",
+    "duration": 132,
+    "age": "T18",
+    "score": 9,
+    "favorite": false,
+    "director": "Bong Joon-ho",
+    "cast": [
+      "Song Kang-ho",
+      "Choi Woo-shik",
+      "Park So-dam"
+    ],
+    "poster": "assets/posters/parasite.jpg",
+    "description": "Một gia đình nghèo len vào cuộc sống của một gia đình giàu có."
+  },
+  {
+    "id": 8,
+    "name": "Avengers: Endgame",
+    "year": 2019,
+    "category": "Hành động",
+    "country": "Mỹ",
+    "duration": 181,
+    "age": "T13",
+    "score": 8,
+    "favorite": false,
+    "director": "Anthony và Joe Russo",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Scarlett Johansson"
+    ],
+    "poster": "assets/posters/endgame.jpg",
+    "description": "Các Avengers còn lại tìm cách đảo ngược biến cố đã thay đổi vũ trụ."
+  },
+  {
+    "id": 9,
+    "name": "Spirited Away",
+    "year": 2001,
+    "category": "Hoạt hình",
+    "country": "Nhật Bản",
+    "duration": 125,
+    "age": "P",
+    "score": 9,
+    "favorite": false,
+    "director": "Hayao Miyazaki",
+    "cast": [
+      "Rumi Hiiragi",
+      "Miyu Irino"
+    ],
+    "poster": "assets/posters/spirited-away.jpg",
+    "description": "Cô bé Chihiro lạc vào thế giới linh hồn và tìm cách cứu cha mẹ."
+  },
+  {
+    "id": 10,
+    "name": "Mai",
+    "year": 2024,
+    "category": "Tâm lý",
+    "country": "Việt Nam",
+    "duration": 131,
+    "age": "T18",
+    "score": 7,
+    "favorite": false,
+    "director": "Trấn Thành",
+    "cast": [
+      "Phương Anh Đào",
+      "Tuấn Trần"
+    ],
+    "poster": "assets/posters/mai.jpg",
+    "description": "Câu chuyện của một người phụ nữ đi tìm hạnh phúc giữa nhiều định kiến."
+  }
+]
